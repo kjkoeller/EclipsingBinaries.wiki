@@ -1,0 +1,3 @@
+The `tess_data_search` file uses the _TIC_ number from [Simbad](http://simbad.u-strasbg.fr/simbad/) and searches all of the online TESS database for this system. If the program finds your system it will then find which sectors this system was images in and provide them as an output.
+
+The program then downloads the Full Frame Image (FFI) at a pixel size of 15x15 (about as large as one can get). This downloaded file is a single _fits_ file that has each individual FFI inside of it. The `tess_data_search` program sends this file to the `tesscut.py` program to extract each individual image from this _fits_ file to local specified directory that the user enters after each raw TESS file is downloaded but before the `tesscut` file extracts each image.
