@@ -1,6 +1,18 @@
-# Installation is possible from the source code from the releases. 
+# Installation through `pip`. 
 
-After downloading and extracting the files from the releases page, run the `main.py` file from your python editor of choice (PyCharm, Anaconda/Miniconda, etc.) and enter the number that corresponds to the analysis that you wish to do. If you are unsure of what each number does please read the readme or the wiki page for further details.
+The easiest way to install this package of python programs is through pip. In any command prompt terminal (this is a terminal package) type,
 
-## Installing Packages
-Using the `setup.py` file, the user can install all required packages by running `python setup.py install` in a command line from within the main directory of the python file. This will automatically install the necessary packages before even running the `main.py` file.
+`pip install EclipsingBinaries`
+
+This will auto install all dependencies without worrying if you got the right versions or everything needed. Once installed using pip, to run the actual package type,
+
+`EclipsingBinaries`
+
+This script was automatically installed when you ran the `pip` command above.
+
+## Errors
+The package `llvmlite` seems to be causing issues from the numba package. If you experience an issue removing version `0.38.0` from `llvmlite` when installing through `pip`. Type the following
+
+`pip install EclipsingBinaries --ignore-installed llvmlite`,
+
+and this will ignore removing the last version that was installed.
