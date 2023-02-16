@@ -21,6 +21,7 @@ Remove any files that relate to `llvmlite` from say an Anaconda environment. On 
 Once you find this folder just delete this and try installing just `llvmlite` directly with pip,
 
 `pip install llvmlite`,
+
 and this should clear up this issue for good.
 
 ### Last Resort
@@ -30,3 +31,11 @@ Otherwise, if the above does not work, this is a fine workaround:
 `pip install EclipsingBinaries --ignore-installed llvmlite`,
 
 and this will ignore removing the last version that was installed.
+
+## Checking Version
+
+If you need to check the version of your installation, you can type the following,
+
+`pip show EclipsingBinaries`,
+
+and look for the `version` line.
