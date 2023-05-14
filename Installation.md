@@ -20,6 +20,8 @@ These updates will only be `stable` versions of the package and not alpha or bet
 
 `pip install --upgrade EclipsingBinaries==v2.8.4a7`
 
+The above example is only meant as an example and if you need a specific or the latest version go [here](https://github.com/kjkoeller/EclipsingBinaries/releases)
+
 ## Errors
 The package `llvmlite` seems to be causing issues from the numba package. If you experience an issue removing version `0.38.0` from `llvmlite` when installing through `pip`. Try the following steps:
 
