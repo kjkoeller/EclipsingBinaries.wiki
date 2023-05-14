@@ -10,6 +10,16 @@ This will auto install all dependencies without worrying if you got the right ve
 
 This script was automatically installed when you ran the `pip` command above.
 
+## Updating through `pip`
+
+When you want/need to update the package type,
+
+`pip install --upgrade EclipsingBinaries`
+
+These updates will only be `stable` versions of the package and not alpha or beta releases. Those can be installed by typing,
+
+`pip install --upgrade EclipsingBinaries==v2.8.4a7`
+
 ## Errors
 The package `llvmlite` seems to be causing issues from the numba package. If you experience an issue removing version `0.38.0` from `llvmlite` when installing through `pip`. Try the following steps:
 
